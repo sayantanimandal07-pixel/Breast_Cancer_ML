@@ -149,6 +149,7 @@ venv\Scripts\activate
 
 ### 4. Install the required libraries
 
+
 ```bash
 pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 ```
